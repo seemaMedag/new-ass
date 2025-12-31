@@ -1,0 +1,11 @@
+
+<h2>Weather Data</h2>
+
+<button (click)="fetchWeather()">Get Weather</button>
+
+<div *ngIf="weather">
+  <h3>{{ weather.name }}</h3>
+  <p>Temperature: {{ weather.main.temp }} °C</p>
+  <p>Condition: {{ weather.weather[0].description }}</p>
+</div>
+

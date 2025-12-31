@@ -1,0 +1,8 @@
+<h1>{{ title }}</h1>  <!-- Optional title -->
+<nav>
+  <a routerLink="/products" routerLinkActive="active">Products</a> |
+  <a routerLink="/auth" routerLinkActive="active">Auth</a> |
+  <a routerLink="/orders" routerLinkActive="active">Orders</a> |
+  <a routerLink="/weather" routerLinkActive="active">Weather</a>
+</nav>
+<router-outlet></router-outlet>  <!-- This renders the routed components -->

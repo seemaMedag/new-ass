@@ -1,0 +1,25 @@
+<p>product-list works!</p>
+<h2>Products</h2>
+
+<table border="1">
+ <tr>
+  <th>Name</th><th>Price</th><th>Description</th><th>Action</th>
+ </tr>
+
+ <tr *ngFor="let p of products">
+  <td>{{p.name}}</td>
+  <td>{{p.price}}</td>
+  <td>{{p.description}}</td>
+  <td>
+    <button (click)="edit(p)">Edit</button>
+    <button (click)="delete(p._id)">Delete</button>
+  </td>
+ </tr>
+</table>
+
+<br>
+
+<input [(ngModel)]="model.name" placeholder="Name">
+<input [(ngModel)]="model.price" placeholder="Price">
+<input [(ngModel)]="model.description" placeholder="Description">
+<button (click)="save()">Save</button>

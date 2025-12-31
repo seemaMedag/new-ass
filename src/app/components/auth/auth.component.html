@@ -1,0 +1,12 @@
+<p>auth works!</p>
+<h2>Auth</h2>
+<form (ngSubmit)="onLogin()">
+  <input [(ngModel)]="credentials.username" placeholder="Username" required [ngModelOptions]="{standalone: true}">
+  <input [(ngModel)]="credentials.password" type="password" placeholder="Password" required [ngModelOptions]="{standalone: true}">
+  <button type="submit">Login</button>
+</form>
+<form (ngSubmit)="onRegister()">
+  <input [(ngModel)]="credentials.username" placeholder="Username" required [ngModelOptions]="{standalone: true}">
+  <input [(ngModel)]="credentials.password" type="password" placeholder="Password" required [ngModelOptions]="{standalone: true}">
+  <button type="submit">Register</button>
+</form>

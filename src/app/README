@@ -1,0 +1,33 @@
+# MEAN Stack Assignment – Product CRUD + Auth + Orders + Weather API
+
+## 👩‍💻 Developed By: Your Name
+📧 Email: seemamedage17@gmail.com
+
+---
+
+## 📌 Project Overview
+This application is developed as part of the Angular / MEAN Stack Coding Assignment.
+
+### ✔ Features Completed
+- Product CRUD using **MongoDB**
+- User Registration & Login using **MySQL**
+- Secure password hashing using **bcrypt**
+- Orders API (Create, Get, Update, Delete)
+- Weather API Integration using **OpenWeather API**
+- Angular Frontend Application
+
+---
+
+## 🏗 Tech Stack
+Frontend: Angular  
+Backend: Node.js + Express  
+Database 1: MongoDB (Products)  
+Database 2: MySQL (Users)  
+3rd Party API: OpenWeather API  
+HTTP Client: Axios
+
+---
+
+# 🚀 Application Setup Guide
+
+## 🔹 1️⃣ Clone Repository
